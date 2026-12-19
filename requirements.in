@@ -1,6 +1,6 @@
 # Direct runtime dependencies. requirements.txt is generated from this file:
 #   pip-compile --generate-hashes --allow-unsafe --strip-extras requirements.in
-fastapi==0.165.0
+fastapi==0.168.1
 uvicorn==0.54.0
 httpx==0.28.1
 pydantic==2.14.4
